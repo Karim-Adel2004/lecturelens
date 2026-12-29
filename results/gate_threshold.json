@@ -1,0 +1,38 @@
+{
+ "dev": {
+  "threshold": 0.9804890155792236,
+  "objective": "fr_cap",
+  "embed_model": "bge-m3",
+  "rerank_model": "qwen3-reranker-0.6b",
+  "tuned_on": "tuning set (500 questions)",
+  "tuning_metrics": {
+   "threshold": 0.9804890155792236,
+   "refusal_precision": 0.7727272727272727,
+   "refusal_recall": 0.272,
+   "refusal_f1": 0.40236686390532544,
+   "false_refusal_rate": 0.08,
+   "n_answerable": 250,
+   "n_unanswerable": 250,
+   "accuracy": 0.596,
+   "refused_share": 0.176
+  }
+ },
+ "dev_train": {
+  "threshold": 0.9866299331188202,
+  "objective": "fr_cap",
+  "embed_model": "bge-m3",
+  "rerank_model": "qwen3-reranker-0.6b",
+  "tuned_on": "tuning set (500 questions)",
+  "tuning_metrics": {
+   "threshold": 0.9866299331188202,
+   "refusal_precision": 0.7311827956989247,
+   "refusal_recall": 0.272,
+   "refusal_f1": 0.3965014577259475,
+   "false_refusal_rate": 0.1,
+   "n_answerable": 250,
+   "n_unanswerable": 250,
+   "accuracy": 0.586,
+   "refused_share": 0.186
+  }
+ }
+}

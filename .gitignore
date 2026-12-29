@@ -1,0 +1,32 @@
+.env
+data/raw/
+data/cache/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Evaluation code (kept locally only)
+src/eval_retrieval.py
+src/eval_rerank.py
+src/eval_answers.py
+src/faithfulness.py
+scripts/compare_rerank_modes.py
+scripts/build_report.py
+scripts/run_person1.py
+scripts/run_person2.py
+scripts/run_person3.py
+
+# Evaluation results (kept locally only)
+old_raw_rerank/
+gate_accuracy/
+# app.py needs gate_threshold.json, so it is the only results file uploaded
+results/*
+!results/gate_threshold.json
+
+# Other local-only files
+scripts/run_all.py
+notebooks/
+tests/
+LectureLens master discussion guide.docx
+src/stubs.py
+src/pipeline.py

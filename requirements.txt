@@ -1,0 +1,14 @@
+numpy
+scipy
+rank_bm25
+faiss-cpu
+requests
+matplotlib
+pytest
+# Person 3
+gradio
+python-docx
+python-pptx
+pillow
+# optional: only used if GitHub is unreachable when (re)building the data
+# datasets
