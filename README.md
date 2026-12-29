@@ -4,6 +4,14 @@ LectureLens answers questions from a fixed set of documents, cites the paragraph
 
 Every model runs through one OpenAI-compatible API, so no GPU and no Hugging Face downloads are needed.
 
+## Team
+
+| Name | ID | Role |
+|---|---|---|
+| Alhassan Fedawy | 231004949 | Data and retrieval |
+| Karim Adel | 221006063 | Reranker and refusal gate |
+| Roaa Ahmed | 221005006 | Generation, answer metrics and demo |
+
 ## Quick start (any laptop)
 
 ```

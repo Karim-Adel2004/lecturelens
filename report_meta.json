@@ -4,8 +4,8 @@
   "course": "Image Processing",
   "date": "",
   "team": [
-    {"name": "Alhassan Fedawy", "id": "ID", "role": "Data and retrieval (Person 1)"},
-    {"name": "Kareem Adel", "id": "ID", "role": "Reranker and refusal gate (Person 2)"},
-    {"name": "Roaa Ahmed", "id": "ID", "role": "Generation, answer metrics and demo (Person 3)"}
+    {"name": "Alhassan Fedawy", "id": "231004949", "role": "Data and retrieval (Person 1)"},
+    {"name": "Karim Adel", "id": "221006063", "role": "Reranker and refusal gate (Person 2)"},
+    {"name": "Roaa Ahmed", "id": "221005006", "role": "Generation, answer metrics and demo (Person 3)"}
   ]
 }
